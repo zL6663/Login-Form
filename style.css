@@ -1,0 +1,171 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Regular.ttf');
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#333;
+    padding:20px;
+}
+
+.login{
+    width:420px;
+    min-height:580px;
+
+    background:url(images/bg-01.jpg) center/cover no-repeat;
+
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.6);
+}
+
+form{
+    width:100%;
+    min-height:580px;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+
+    background:rgba(0,0,0,.55);
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:rgba(255,255,255,.75);
+    text-align:center;
+    margin-bottom:35px;
+    font-size:14px;
+}
+
+label{
+    color:rgba(255,255,255,.9);
+    font-size:13px;
+    margin-bottom:8px;
+}
+
+input:not([type="checkbox"]){
+    height:50px;
+
+    border:none;
+    outline:none;
+
+    border-radius:25px;
+
+    padding:0 20px;
+
+    margin-bottom:20px;
+
+    background:rgba(255,255,255,.18);
+
+    color:white;
+
+    transition:.3s;
+}
+
+input:not([type="checkbox"]):focus{
+    background:rgba(255,255,255,.28);
+    box-shadow:0 0 0 3px rgba(37,99,235,.25);
+}
+
+input::placeholder{
+    color:rgba(255,255,255,.6);
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    margin:0;
+    font-size:13px;
+}
+
+.remember input{
+    margin:0;
+    cursor:pointer;
+}
+
+.options a,
+.signup a{
+    color:white;
+    text-decoration:none;
+}
+
+.options a:hover,
+.signup a:hover{
+    text-decoration:underline;
+}
+
+button{
+    height:50px;
+
+    border:none;
+    border-radius:25px;
+
+    background:#2563eb;
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+button:active{
+    transform:translateY(0);
+}
+
+.signup{
+    margin-top:25px;
+
+    text-align:center;
+
+    color:rgba(255,255,255,.85);
+
+    font-size:14px;
+}
+
+@media(max-width:480px){
+
+    .login{
+        width:100%;
+    }
+
+    form{
+        padding:30px;
+    }
+
+}
